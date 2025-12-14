@@ -1,0 +1,30 @@
+{
+	"folders": [
+		{
+			"name": "onjs",
+			"path": "onjs"
+		},
+		{
+			"name": "onshape-api-tests",
+			"path": "onshape-api-tests"
+		},
+		{
+			"name": "SVG to Sketch FS",
+			"path": "SVG to Sketch FS"
+		},
+		{
+			"name": "svg2onshape-app",
+			"path": "svg2onshape-app"
+		},
+		{
+			"name": "SVG2Sketch-app",
+			"path": "SVG2Sketch-app"
+		}
+	],
+	"settings": {
+		// Each folder will be recognized as its own workspace with its own git repository
+		// This prevents the "Initialize Repository" message
+		"git.autoRepositoryDetection": true,
+		"git.repositoryScanMaxDepth": 0
+	}
+}
