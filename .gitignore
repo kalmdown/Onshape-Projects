@@ -1,0 +1,15 @@
+# This is a parent folder containing multiple independent projects
+# Each subdirectory has its own git repository
+# This minimal git repository at the root exists only to suppress VS Code's 
+# "Initialize Repository" message - it is not used for version control
+
+# Ignore all subdirectories (they have their own git repositories)
+*/
+
+# Ignore common files at root level
+.vscode/
+.cursor/
+.specstory/
+
+# But keep the workspace file visible (optional)
+!Onshape Projects.code-workspace
